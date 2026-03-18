@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "85258911358",
+    "project_id": "j200532",
+    "storage_bucket": "j200532.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85258911358:android:d072a406de7c73c004a22f",
+        "android_client_info": {
+          "package_name": "com.example.mindwelllogin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "85258911358-5ae4crfhqmv731anrpa9fbrvubci9lb9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiS0Cng18vW4-sm6R0ZXcPZo9vRpPtjIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "85258911358-5ae4crfhqmv731anrpa9fbrvubci9lb9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

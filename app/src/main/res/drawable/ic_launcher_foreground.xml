@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background Glow -->
+    <path
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"
+        android:fillColor="#1AFFFFFF"/>
+
+    <!-- Stylized Lotus / Spa Icon -->
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M54,28C51.5,28 49.5,30.5 49.5,33.5C49.5,36.5 54,42 54,42C54,42 58.5,36.5 58.5,33.5C58.5,30.5 56.5,28 54,28Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M44,35C41.5,33.5 38,34.5 37,37C36,39.5 39,44 43,47C43,47 44.5,42 45.5,39.5C46.5,37 46.5,36.5 44,35Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M64,35C66.5,33.5 70,34.5 71,37C72,39.5 69,44 65,47C65,47 63.5,42 62.5,39.5C61.5,37 61.5,36.5 64,35Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M38,48C35.5,48 33,51 33,54C33,57 38,60 42,60C42,60 42,55 42,52C42,49 40.5,48 38,48Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M70,48C72.5,48 75,51 75,54C75,57 70,60 66,60C66,60 66,55 66,52C66,49 67.5,48 70,48Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M54,65C50,65 46,62 42,62C42,62 45,75 54,75C63,75 66,62 66,62C62,62 58,65 54,65Z"/>
+</vector>

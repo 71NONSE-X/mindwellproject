@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">MindWell</string>
+
+    <!-- Firebase Web Client ID -->
+    <string name="default_web_client_id">85258911358-5ae4crfhqmv731anrpa9fbrvubci9lb9.apps.googleusercontent.com</string>
+
+    <!-- Registration Strings -->
+    <string name="create_account">Create Account</string>
+    <string name="join_community">Join our mental health community</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_hint">Your Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="confirm_password_hint">Re-enter your password</string>
+    <string name="terms_conditions">I agree to Terms &amp; Conditions</string>
+    <string name="sign_up_button">Sign Up</string>
+    <string name="or_sign_up_with">or sign up with</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Validation Messages -->
+    <string name="error_name_required">Full name is required</string>
+    <string name="error_password_mismatch">Passwords don\'t match</string>
+    <string name="error_terms_required">Please accept terms &amp; conditions</string>
+    <string name="registration_successful">Registration successful!</string>
+    <string name="registration_failed">Registration failed</string>
+</resources>

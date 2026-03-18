@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Lotus / Spa Icon for Zen Vibe -->
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M54,20C51.5,20 49.5,22.5 49.5,25.5C49.5,28.5 54,34 54,34C54,34 58.5,28.5 58.5,25.5C58.5,22.5 56.5,20 54,20Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M44,27C41.5,25.5 38,26.5 37,29C36,31.5 39,36 43,39C43,36 44.5,34 45.5,31.5C46.5,29 46.5,28.5 44,27Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M64,27C66.5,25.5 70,26.5 71,29C72,31.5 69,36 65,39C65,36 63.5,34 62.5,31.5C61.5,29 61.5,28.5 64,27Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M38,40C35.5,40 33,43 33,46C33,49 38,52 42,52C42,52 42,47 42,44C42,41 40.5,40 38,40Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M70,40C72.5,40 75,43 75,46C75,49 70,52 66,52C66,52 66,47 66,44C66,41 67.5,40 70,40Z"/>
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M54,57C50,57 46,54 42,54C42,54 45,67 54,67C63,67 66,54 66,54C62,54 58,57 54,57Z"/>
+
+    <!-- Abstract "MW" (MindWell) curve at the bottom -->
+    <path
+        android:pathData="M30,80 Q54,95 78,80"
+        android:strokeWidth="4"
+        android:strokeColor="#D0BCFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+</vector>
